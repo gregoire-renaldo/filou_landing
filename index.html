@@ -3,68 +3,161 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Filou - Gestion d'Entreprise Simplifiée</title>
-    <meta name="description" content="Filou : L'application idéale pour gérer vos devis, factures et clients avec simplicité.">
+    <title>Filou - L'app des artisans et pros indépendants</title>
+    <meta name="description" content="Filou centralise vos devis, clients et suivi d'intervention. Gagnez du temps chaque jour avec une app pensée pour les pros de terrain.">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <header class="hero">
+    <header class="hero" id="top">
+        <div class="hero-glow hero-glow-one"></div>
+        <div class="hero-glow hero-glow-two"></div>
+
         <div class="container">
-            <h1 class="logo">Filou</h1>
-            <p class="tagline">Gérez votre entreprise avec simplicité.</p>
-            <p class="sub-tagline">Devis, factures, et gestion clients, tout en un seul endroit.</p>
-            <!-- <a href="#" class="btn-primary">Télécharger l'application</a> -->
-            <p class="coming-soon">Sur iOS et Android</p>
+            <nav class="top-nav" aria-label="Navigation principale">
+                <a href="#top" class="brand-link" aria-label="Filou accueil">
+                    <img src="assets/images/logo-filou.png" alt="Logo Filou" class="brand-logo">
+                    <span class="brand-name">Filou</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#features">Fonctionnalités</a>
+                    <a href="#contact">Assistance</a>
+                </div>
+            </nav>
+
+            <div class="hero-content">
+                <p class="eyebrow">Application mobile pour artisans et TPE</p>
+                <h1>Pilotez vos devis, vos clients et vos interventions depuis une seule app.</h1>
+                <p class="hero-subtitle">
+                    Filou simplifie votre quotidien: création de devis, suivi client, envoi rapide et organisation de vos infos
+                    sans friction.
+                </p>
+
+                <div class="store-buttons" aria-label="Liens de telechargement">
+                    <a class="store-badge-link" href="https://apps.apple.com/fr/app/filou-bluepocket/id6758613330" target="_blank" rel="noopener noreferrer" aria-label="Telecharger Filou sur App Store">
+                        <img
+                            class="store-badge-image"
+                            src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="Download on the App Store"
+                            loading="eager"
+                        >
+                    </a>
+                    <a class="store-badge-link" href="https://play.google.com/store/apps/details?id=com.bluepockets.filou" target="_blank" rel="noopener noreferrer" aria-label="Telecharger Filou sur Google Play">
+                        <img
+                            class="store-badge-image store-badge-image-android"
+                            src="https://play.google.com/intl/en_us/badges/static/images/badges/fr_badge_web_generic.png"
+                            alt="Disponible sur Google Play"
+                            loading="eager"
+                        >
+                    </a>
+                </div>
+
+                <p class="compatibility">Compatible iOS et Android</p>
+            </div>
         </div>
     </header>
 
-    <section class="features">
+    <section class="value-strip" aria-label="Promesses Filou">
+        <div class="container value-grid">
+            <article>
+                <h2>Gagnez du temps</h2>
+                <p>Moins d'administratif, plus de terrain.</p>
+            </article>
+            <article>
+                <h2>Restez pro</h2>
+                <p>Des devis clairs et une communication plus fluide.</p>
+            </article>
+            <article>
+                <h2>Centralisez tout</h2>
+                <p>Clients, documents et suivi dans la meme interface.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="features" id="features">
         <div class="container">
-            <h2>Fonctionnalités Clés</h2>
+            <p class="section-eyebrow">Fonctionnalites</p>
+            <h2>Tout ce qu'il faut pour gérer votre activite sans complexité</h2>
             <div class="feature-grid">
-                <div class="feature-card">
-                    <h3>Gestion des Devis</h3>
-                    <p>Créez et envoyez des devis professionnels en quelques secondes.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Suivi Clients</h3>
-                    <p>Gardez une trace de tous vos clients et de leur historique.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Interface Intuitive</h3>
-                    <p>Une expérience utilisateur pensée pour vous faire gagner du temps.</p>
-                </div>
+                <article class="feature-card">
+                    <h3>Devis assistés par IA</h3>
+                    <p>Préparez un devis solide à partir d'un simple besoin client, en reduisant le temps de saisie.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Dictée vocale</h3>
+                    <p>Dictez vos informations rapidement sur chantier et transformez-les en contenu exploitable.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Gestion clients complete</h3>
+                    <p>Retrouvez vos clients, leur historique et leurs demandes sans repartir de zero a chaque fois.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Une app qui apprend avec vous</h3>
+                    <p>Plus vous utilisez Filou, plus vos habitudes sont prises en compte, avec moins de modifications manuelles a faire.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Envoi rapide des devis</h3>
+                    <p>Partagez vos devis par email en quelques gestes pour accelerer la validation et demarrer plus vite.</p>
+                </article>
+                    <article class="feature-card">
+                        <h3>Suivi d'ouverture des devis</h3>
+                        <p>Voyez en un coup d'oeil si un devis a ete ouvert, pour relancer au bon moment avec le bon contexte.</p>
+                    </article>
+                <article class="feature-card">
+                    <h3>Templates juridiques</h3>
+                    <p>Insérez facilement vos conditions legales pour garder des documents clairs et fiables.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Connexion simplifiee</h3>
+                    <p>Connectez-vous avec Apple ou Google et accedez a votre activité en quelques secondes.</p>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Placeholder for multiple screenshots if needed -->
-    <!-- 
-    <section class="gallery">
-        <div class="container">
-            <h2>Aperçu</h2>
-            <div class="screenshot-grid">
-                <div class="screenshot-placeholder">Capture d'écran 1</div>
-                <div class="screenshot-placeholder">Capture d'écran 2</div>
+    <section class="download-cta" aria-label="Telechargement">
+        <div class="container download-cta-inner">
+            <div>
+                <p class="section-eyebrow">Passez a l'action</p>
+                <h2>Télechargez Filou et simplifiez votre gestion dès aujourd'hui.</h2>
+                <p>Installez l'application sur votre mobile pour gerer vos devis et vos clients ou que vous soyez.</p>
+            </div>
+            <div class="store-buttons" aria-label="Liens de telechargement">
+                <a class="store-badge-link" href="https://apps.apple.com/fr/app/filou-bluepocket/id6758613330" target="_blank" rel="noopener noreferrer" aria-label="Telecharger Filou sur App Store">
+                    <img
+                        class="store-badge-image"
+                        src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                        alt="Download on the App Store"
+                        loading="lazy"
+                    >
+                </a>
+                <a class="store-badge-link" href="https://play.google.com/store/apps/details?id=com.bluepockets.filou" target="_blank" rel="noopener noreferrer" aria-label="Telecharger Filou sur Google Play">
+                    <img
+                        class="store-badge-image store-badge-image-android"
+                        src="https://play.google.com/intl/en_us/badges/static/images/badges/fr_badge_web_generic.png"
+                        alt="Disponible sur Google Play"
+                        loading="lazy"
+                    >
+                </a>
             </div>
         </div>
-    </section> 
-    -->
+    </section>
 
     <section class="assistance" id="contact">
         <div class="container">
             <h2>Assistance</h2>
-            <p>Vous rencontrez un problème ou vous avez une question ?</p>
-            <p>Contactez notre équipe de support à tout moment :</p>
+            <p>Un besoin, une question, ou un blocage dans l'app ?</p>
+            <p>Notre équipe vous repond rapidement:</p>
             <a href="mailto:bluepocketapps@gmail.com" class="email-link">bluepocketapps@gmail.com</a>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <p>&copy; 2024 Filou. Tous droits réservés.</p>
+            <p>&copy; 2026 Filou. Tous droits réservés.</p>
         </div>
     </footer>
 
